@@ -1,1 +1,1 @@
-# product-data-health-check
+AI-assisted data governance project on Open Food Facts product data
