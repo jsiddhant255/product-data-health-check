@@ -1,0 +1,14 @@
+# Large raw downloads (keep only small extracts in data/)
+data/raw/
+*.tsv.gz
+*.csv.gz
+
+# Secrets: never commit these
+.env
+*.key
+credentials*.json
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
