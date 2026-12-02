@@ -1,4 +1,5 @@
 -- Part-1: completeness
+-- Q: How much is filled in?
 SELECT 
     COUNT(*)                                                            AS total_products,
     COUNT(NULLIF(TRIM(brands),''))                                      AS brands_filled,
